@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">보증금 노트</string>
+    <string name="title_activity_main">보증금 노트</string>
+    <string name="package_name">kr.example.depositnote</string>
+    <string name="custom_url_scheme">kr.example.depositnote</string>
+</resources>

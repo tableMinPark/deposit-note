@@ -1,0 +1,19 @@
+{
+  "verifiedAt": "2026-12-17",
+  "sourceUrl": "https://www.law.go.kr/LSW/lsHstListR.do?lsId=004950",
+  "unit": "만원, [보증금 상한, 최우선변제금]",
+  "periods": [
+    { "from": "1984-06-14", "kind": "two", "limits": { "metro": [300, 300], "other": [200, 200] } },
+    { "from": "1987-12-01", "kind": "two", "limits": { "metro": [500, 500], "other": [400, 400] } },
+    { "from": "1990-02-19", "kind": "two", "limits": { "metro": [2000, 700], "other": [1500, 500] } },
+    { "from": "1995-10-19", "kind": "two", "excludeCounty": true, "limits": { "metro": [3000, 1200], "other": [2000, 800] } },
+    { "from": "2001-09-15", "kind": "three", "limits": { "overcrowded": [4000, 1600], "metro": [3500, 1400], "other": [3000, 1200] } },
+    { "from": "2008-08-21", "kind": "three", "limits": { "overcrowded": [6000, 2000], "metro": [5000, 1700], "other": [4000, 1400] } },
+    { "from": "2010-07-26", "kind": "four", "limits": { "seoul": [7500, 2500], "overcrowded": [6500, 2200], "metro": [5500, 1900], "other": [4000, 1400] }, "extra": { "overcrowded": [], "metro": ["안산시", "용인시", "김포시", "광주시"] } },
+    { "from": "2014-01-01", "kind": "four", "limits": { "seoul": [9500, 3200], "overcrowded": [8000, 2700], "metro": [6000, 2000], "other": [4500, 1500] }, "extra": { "overcrowded": [], "metro": ["안산시", "용인시", "김포시", "광주시"] } },
+    { "from": "2016-03-31", "kind": "four", "limits": { "seoul": [10000, 3400], "overcrowded": [8000, 2700], "metro": [6000, 2000], "other": [5000, 1700] }, "extra": { "overcrowded": [], "metro": ["세종", "안산시", "용인시", "김포시", "광주시"] } },
+    { "from": "2018-09-18", "kind": "four", "limits": { "seoul": [11000, 3700], "overcrowded": [10000, 3400], "metro": [6000, 2000], "other": [5000, 1700] }, "extra": { "overcrowded": ["세종", "용인시", "화성시"], "metro": ["안산시", "김포시", "광주시", "파주시"] } },
+    { "from": "2021-05-11", "kind": "four", "limits": { "seoul": [15000, 5000], "overcrowded": [13000, 4300], "metro": [7000, 2300], "other": [6000, 2000] }, "extra": { "overcrowded": ["세종", "용인시", "화성시", "김포시"], "metro": ["안산시", "광주시", "파주시", "이천시", "평택시"] } },
+    { "from": "2023-02-21", "kind": "four", "limits": { "seoul": [16500, 5500], "overcrowded": [14500, 4800], "metro": [8500, 2800], "other": [7500, 2500] }, "extra": { "overcrowded": ["세종", "용인시", "화성시", "김포시"], "metro": ["안산시", "광주시", "파주시", "이천시", "평택시"] } }
+  ]
+}

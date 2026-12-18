@@ -1,0 +1,2 @@
+import createMDX from '@next/mdx';
+export default createMDX({})({ pageExtensions: ['ts', 'tsx', 'mdx'], reactStrictMode: true, devIndicators: false, async headers() { return [{ source: '/:path*', headers: [{ key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'same-origin' }, { key: 'X-Frame-Options', value: 'DENY' }] }]; }, turbopack: { root: import.meta.dirname } });

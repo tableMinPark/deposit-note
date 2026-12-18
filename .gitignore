@@ -1,0 +1,44 @@
+# IDE
+.idea/
+
+# 클로드 관련 설정과 안내
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+
+# 설치·빌드 결과
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# 키 값. 예시 파일만 올린다
+.env*
+!.env.example
+
+# 서버 데이터 (기본 위치는 사용자 홈의 .deposit-note)
+/frontend/data
+
+# 실명·주소가 들어 있는 원본. 절대 올리지 않는다
+*.xlsx
+*.xls
+*.pdf
+
+# 기획·설계·진행 문서와 실제 사건 자료
+/docs/
+# 실제 건물 자료로 돌리는 검증 테스트
+/frontend/tests/private/
+
+# 설치한 패키지에서 복사되는 파일
+/frontend/public/ocr
+/frontend/public/_*
+
+# 백업
+/백업
+
+# 안드로이드 빌드 결과
+/android/app/build
+/android/.gradle
+/android/local.properties
